@@ -1,4 +1,7 @@
-Configuring the device can become tricky because of its very limited resources. Especially when adding Bings it is very much possible that you will reach its limitations quickly. Depending on how many Button-functions you use
+Configuring the device can become tricky because of its very limited resources. Especially when adding Bings it is very much possible that you will reach its limitations quickly. Depending on the button-configuration and the number of used Bings and if you set a Reminder or Random Timer, you may only be able to configure one to seven Bings.
+The configuration is saved on volatile storage, meaning that **when the device looses power, its configuration will be lost**. You can save the button configuration by using a macro, which is saved on the non-volatile storage.
+
+> Be aware that the app does can not check the current configuration of the board but rather remembers it from last time by saving it on the phone. This means that when you configure a device on one phone and then the configuration is changed elsewhere (either because the device lost power for a while or it was configured by another phone), the phone will still show the boards old configuration and will not realize the changes!
 
 # Adding bings
 This screen has three main functions: Bings, Reminder and Random Timers.
@@ -22,10 +25,13 @@ When creating a Random timer you will be asked to provide a timeframe and the nu
 > Provided timeframe: 1 hour
 > The Random Timer will fire either after 15, 30, 45 or 60 minutes.
 
-**Be aware that the random timer can only run once at a time. If it is started by several Bings at overlapping times, the behavior is undefined.**
+**Note that the random timer can only run once at a time. If it is started by several Bings at overlapping times, the behavior is undefined.**
 
 
 # Configuring the button
+You can set a variety of different feedback- and logging-options.
+You can also define if the current selected button configuration should be saved as a macro and will be restored when the device boots. 
+Note that you can only set one button configuration as a boot-macro. If you want to change it, you have to reset the whole device first
 
-
-# Adding a boot macro
+# Adding a Boot Macro
+Sometimes it is important to inform the user when the device was rebooted and lost its configuration (for example, to signal that the Bings have stopped working). You can set a Boot Macro that will give feedback as soon as the device (re)boots.
