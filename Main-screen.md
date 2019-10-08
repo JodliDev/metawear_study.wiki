@@ -1,5 +1,3 @@
-# The main screen
-
 ## Connect to a device
 This is the main way to work with a device. When connected to a device you can change its configurations, download or delete its saved log data or export its configuration into an external file.
 
@@ -7,8 +5,10 @@ This is the main way to work with a device. When connected to a device you can c
 The option is meant for transfering the same configuration to multiple boards at the same time. In order to use this option you have to export a configuration file first (see XXX). After choosing "Configure multiple devices" you will be asked to load a configurations file. Every board you add to the list will automatically be configured with that file
 
 ## Backup
-With this you can backup all board states that are saved on the board. When you connect to a board that has already been programmed by another phone, your current
+With this option you can backup all board states that are saved in the app. The configuration from a board can only be continued by the phone that started the current configuration. Meaning, that when you connect a different board to an already configured board, you need to first reset the board in order to configure it further or download its data. By using a backup from the original phone, you can circumvent this limitation.
 
-This includes all the configurations for all boards that have been configured with that phone, 
+## Import
+Here you can import the board states from a file (see XXX). Please not that all board states that are currently saved in the app will be deleted first.
 
-This option is important when you want to have the option for switching the phone but need to remember the states of the boards you have already programmed
+## Server backup
+When provided with a server-url, the app will automatically upload all datafiles and app state backups (state backups will be uploaded every time you disconnect from a board. For more details read XXX
