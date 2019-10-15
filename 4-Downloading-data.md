@@ -1,3 +1,4 @@
+# General
 When downloading data a few things have to taken into consideration:
 
 First and foremost **data can only be downloaded once**! Because of a firmware-limitation all downloaded data will be deleted as soon as its download is finished.
@@ -8,3 +9,5 @@ Secondly the device has no inbuilt clock, meaning that all timestamps are actual
 This also means, that when the clock on the phone was changed after configuring the device, timestamps in the data will be influenced.
 
 Lastly, when changing the configuration of the device, all already existing log data may become faulty.
+
+# Output-Files explained
