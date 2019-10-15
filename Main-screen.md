@@ -1,4 +1,4 @@
-[[/images/main_screen.jpg|The main screen]]
+[[/images/main_screen.jpg|Main screen]]
 
 ## 1.) Connect to a device
 This is the main way to work with a device. When connected to a device you can change its configurations, download or delete its saved log data or export its configuration into an external file.
