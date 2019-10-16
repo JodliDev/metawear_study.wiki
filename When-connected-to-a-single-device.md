@@ -10,7 +10,7 @@ Use this to start a new configuration of your board. Generally it is best to res
 Change and view the current configuration that is saved on the device.
 
 ## (4) Download
-Download all log data that are saved on the board. Be aware that **all log data will be deleted as soon as they are downloaded**. See XXX for more information.
+Download all log data that are saved on the board. Be aware that **all log data will be deleted as soon as they are downloaded**. See [Downloading data](Downloading-data) for more information.
 
 ## (5) Clear data
 Clear all data that are currently saved on the board. Log data are saved on the persistent memory of the device. They will not be deleted (even when the device looses power) unless they are explicitly cleared or downloaded.

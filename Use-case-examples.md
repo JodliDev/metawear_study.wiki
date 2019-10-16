@@ -2,7 +2,7 @@
 > We will add a notification that will fire twice at random between 13:00 and 21:00. The time of the notifications will be logged.
 > Also, the notification will be repeated every 10 minutes until the user reacts by pressing the button.
 
-After you have connected to the device, press _New_ (1) on the overview screen.
+After you have connected to the device, press _New_ on the overview screen.
 
 [[/images/usecase_notification/bing_main.jpg]]
 
