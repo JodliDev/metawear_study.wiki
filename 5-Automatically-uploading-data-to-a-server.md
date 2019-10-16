@@ -6,7 +6,7 @@ On the main page of the app you can provide an url to a server-address where all
 > When providing the following url: www.example.com/somefolder/other_name.xyz
 > MetaWear Admin will assume that the follwing url exists: https://www.example.com/somefolder/other_name.xyz
 
-The server must be able to accept all sent data. The easiest way to do that is to copy both files in the backend-folder (XXX).
+The server must be able to accept all sent data. The easiest way to do that is to copy both files in the backend-folder (XXX) to your server location.
 
 # The backend folder
 (XXX)
