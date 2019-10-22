@@ -1,4 +1,4 @@
-On the main page of the app you can provide an url to a server-address where all data should automatically be uploaded to.
+On the main page of the app you can provide an url to a server-address. MetaWear Admin will automatically try to upload all data to this server-address.
 
 > When providing the following url: www.example.com/somefolder
 > MetaWear Admin will assume that the follwing url exists: https://www.example.com/somefolder/wearable_sync.php
@@ -6,7 +6,7 @@ On the main page of the app you can provide an url to a server-address where all
 > When providing the following url: www.example.com/somefolder/other_name.xyz
 > MetaWear Admin will assume that the follwing url exists: https://www.example.com/somefolder/other_name.xyz
 
-The server must be able to accept all sent data. The easiest way to do that is to copy both files in the backend-folder (XXX) to your server location.
+The server must be able to accept all sent data. The easiest way to do that, is to copy both files in the backend-folder (XXX) to your server location.
 
 # The backend folder
 (XXX)
@@ -21,7 +21,7 @@ You will need to access the file structure of your server via FTP or other means
 
 # Server-requirements
 Your server needs to support PHP and PHP needs to have permission to create files and folders (on a linux-server, also make sure that the folder containing _wearable_sync.php_ has set the correct permissions as well).
-It also needs to support htaccess-files or you need to make sure that the automatically created _wearable_data_-folder is not accessible from the outside to protect your participants data!
+It also needs to support htaccess-files or you need to make sure that the automatically created _wearable_data_-folder is not accessible from outside to protect your participants data!
 
 
 # Behavior of Wearable Admin

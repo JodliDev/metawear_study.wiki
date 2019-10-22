@@ -16,7 +16,7 @@ Also, when the clock on the phone was changed after configuring the device, time
 
 
 > If the app finds data-routes for the accelerometer and the button, it shows the option to _combine data from button and acceleration into an additional file_.
-When this option is checked, an additional file (either _btn_count_acceleration_ or _btn_length_acceleration_) will be created where data from the button and the related data from the accelerometer will be combined together. Additionally, when multiple datasets from the accelerometer belong to a single dataset from the button, their calculated mean and standard deviation will be in this file as well.
+When this option is checked, an additional file (either _btn_count_acceleration_ or _btn_length_acceleration_) will be created where data from the button and the related data from the accelerometer will be combined together. Additionally, when multiple dataentries from the accelerometer belong to a single dataentry from the button, their calculated mean and standard deviation will be in this file as well.
 
 # Output-Files explained
 
@@ -26,7 +26,7 @@ Depending on the datatype, there will be different columns, but all files will a
 * **mac**: the mac-address of the device.
 * **date_formatted**: the formated date-string calculated from the timestamp (its formating depends on the settings of the phone).
 * **time_formatted**: the formated time-string calculated from the timestamp (its formating depends on the settings of the phone).
-* **timestamp**: the timestamp in milliseconds for the dataset (see <https://en.wikipedia.org/wiki/Unix_time>).
+* **timestamp**: the timestamp in milliseconds for the dataentry (see <https://en.wikipedia.org/wiki/Unix_time>).
 
 ## Different output files
 
@@ -56,12 +56,12 @@ Depending on the data-route, different output files are created:
 ### Columns for btn_count_acceleration
 
 * see [Columns for btn_count](#Columns-for-btn_count) and [Columns for acceleration](#Columns-for-acceleration)
-* **acc_data_count**: the number of acceleration-datasets which belong to the button-dataset (nomrally this should be the same number as press_count if the button was not pressed very quickly)
-* **first_acc_timestamp**: the timestamp of the first acceleration-dataset that was found
-* **x_mean**, **y_mean**, **z_mean**: the calculated mean for the axis-value from all matching acceleration-datasets
-* **x_std**, **y_std**, **z_std**: the standart deviation for the axis-value from all matching acceleration-datasets
-* **x_min**, **y_min**, **z_min**: the lowest axis-value from all matching acceleration-datasets
-* **x_max**, **y_max**, **z_max**: the highest axis-value from all matching acceleration-datasets
+* **acc_data_count**: the number of acceleration-entries which belong to the button-entry (nomrally this should be the same number as press_count if the button was not pressed very quickly)
+* **first_acc_timestamp**: the timestamp of the first acceleration-entry that was found
+* **x_mean**, **y_mean**, **z_mean**: the calculated mean for the axis-value from all matching acceleration-entries
+* **x_std**, **y_std**, **z_std**: the standart deviation for the axis-value from all matching acceleration-entries
+* **x_min**, **y_min**, **z_min**: the lowest axis-value from all matching acceleration-entries
+* **x_max**, **y_max**, **z_max**: the highest axis-value from all matching acceleration-entries
 
 ### Columns for btn_length_acceleration
 
