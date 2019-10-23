@@ -1,4 +1,4 @@
-- [Home](/wiki)
+- [Home](./)
 
 1. [General advice](General-advice)
 2. [Main screen](Main-screen)
