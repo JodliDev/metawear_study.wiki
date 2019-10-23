@@ -99,7 +99,7 @@ To signal that the battery level has fallen below 25 percent, check _Enable_ (1)
 
 If you done press _SAVE_
 
-##Finished
+## Finished
 
 The screen with all configurations should look like this:
 
