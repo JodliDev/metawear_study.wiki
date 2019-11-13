@@ -7,10 +7,13 @@ Using _Continue_ has a few drawbacks when configuring the device:
 * Because there is no way to actually check the configuration of the device, the current state of the device is just saved inside the app and loaded when the board is connected again. But if the device lost power or was configured by another phone, all displayed configuration may not be correct.
 * Configurations that have been created by another phone will also not be removed unless the device has been reset.
 
-# All configurations will be lost when the device looses power
+# Battery life
+In general the device should have a battery life of about on week (depending on its configuration and use). When you need to use the device for a longer period of time, it is essential that you make sure that it does not loose power (by recharging) for two reasons:
+
+## All configurations will be lost when the device looses power
 Configuration are saved on volatile storage, meaning that **when the device looses power, its configuration will be lost**. You can save the button configuration by using a macro, which is saved on the non-volatile storage.
 
-# Download-timings my be faulty when the device has lost power
+## Download-timings my be faulty when the device has lost power
 The device itself has no inbuilt clock, meaning that all timestamps are calculated when data is downloaded. In case the device has lost power, all data that was created after the power loss, may have faulty timestamps (until the device is reconfigured).
 Also, when the clock on the phone was changed after configuring the device, timestamps will be influenced as well.
 
