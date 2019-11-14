@@ -1,7 +1,7 @@
 # When programing a device generally use _New_ instead of _Continue_
 You can either use _New_ or _Continue_ to configure a device.
 When using _New_ all configurations on the board will be reset.
-When using _Configure_ you can view and change the current configuration on the board.
+When using _Continue_ you can view and change the current configuration on the board.
 Using _Continue_ has a few drawbacks when configuring the device:
 * Certain configurations can only be removed by reseting the whole device. They will not interfere with the current configurations, but may need additional resources on the board.
 * Because there is no way to actually check the configuration of the device, the current state of the device is just saved inside the app and loaded when the board is connected again. But if the device lost power or was configured by another phone, all displayed configuration may not be correct.
