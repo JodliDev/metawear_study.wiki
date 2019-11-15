@@ -24,6 +24,6 @@ This file makes sure that all data in the automatically created folder _wearable
 You will need to access the file structure of your server via FTP or other means to download uploaded data.
 
 
-# Server-requirements
+# Server requirements
 Your server needs to support PHP, and PHP needs to have permission to create files and folders (on a Linux server, also make sure that the folder containing _wearable_sync.php_ has set the correct permissions).
 It also needs to support htaccess files. If not, you need to make sure that the automatically created _wearable_data_-folder is not accessible by third parties to protect your participants' data!
