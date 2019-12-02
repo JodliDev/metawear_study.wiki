@@ -1,5 +1,5 @@
 Configuring the device can become tricky because of its very limited resources. Especially, when adding Bings it is very possible that you will reach its limitations quickly (if that happens you will get an error called _TimeoutException_). Depending on the button configuration, the number of Bings and whether you set a Reminder or Random Timer, you may only be able to configure one to seven Bings.
-Also, the configuration is saved to a volatile storage, meaning that **when the device loses power, its configuration will be lost**. You can save the button configuration by using a macro, which is saved on the non-volatile storage.
+Also, the configuration is saved to a volatile storage, meaning that **when the device loses power, its configuration will be lost** (see [Battery life](Things-to-look-out-for#battery-life)). You can save the button configuration by using a macro, which is saved on the non-volatile storage.
 
 > Be aware, that the app is not able to check the current configuration of the device but rather remembers it from last time by saving it on the phone. This can cause troubles if the original configuration is lost (e.g., due to power loss) or changed (e.g, due to a new configuration by another phone): As your phone is not able to detect such deviations, it will wrongfully show the device's old configuration!
 
