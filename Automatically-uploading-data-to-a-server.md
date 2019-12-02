@@ -1,4 +1,6 @@
-This section is meant for people with at least minimum knowledge about server administration. On the main page of the app you can provide an URL to a server address. MetaWear Admin will automatically try to upload all data to this server address. In order to use this feature, you need to set up a suitable server structure yourself.
+This section is meant for people with at least minimum knowledge about server administration.
+
+On the main page of the app you can provide an URL to a server address. MetaWear Admin will automatically try to upload all data to this server address. In order to use this feature, you need to set up a suitable server structure yourself.
 The server needs to be able to interpret PHP scripts and it is recommended that it can also handle htaccess-files.
 
 
