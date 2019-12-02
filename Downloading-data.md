@@ -4,8 +4,8 @@ When downloading data, a few things have to be taken into consideration:
 
 * **Data can only be downloaded once**! Because of limitations of the device itself, all downloaded data will be deleted as soon as its download has finished.
 
-* When downloading data, only logs that fit to the current configuration of the device can be "seen" by the app. In other words, logs that where created with a different (older) configuration, are very likely to be lost when downloading the data. Also it is possible that logs from a different configuration will have faulty values.
-For this reason, **it is adviseable to always download data from the same phone (or by using its backup) that has created the configuration for these data**.
+* When downloading data, only logs that fit to the current configuration of the device can be "seen" by the app. In other words, logs that were created with a different (older) configuration, are very likely to be lost when downloading the data. Also it is possible that logs from a different configuration will have faulty values.
+For this reason, **it is advisable to always download data from the same phone (or by using its backup) that has created the configuration for these data**.
 
 * Before the actual download starts, the app checks which types of data it can find on the device. **If there are other types of data on the device, they will not be downloaded and will be deleted instead**. In some cases, (for example, when the device was configured by another phone) the app will find data routes that can not automatically be classified and will ask you to classify them. If data is incorrectly classified the resulting values may be unusable (but normally the data type is checked while downloading).
 
