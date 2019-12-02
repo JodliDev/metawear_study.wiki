@@ -1,4 +1,7 @@
-On the main page of the app you can provide an URL to a server address. MetaWear Admin will automatically try to upload all data to this server address.
+This section is meant for people with at least minimum knowledge about server administration. On the main page of the app you can provide an URL to a server address. MetaWear Admin will automatically try to upload all data to this server address. In order to use this feature, you need to set up a suitable server structure yourself.
+The server needs to be able to interpret PHP scripts and it is recommended that it can also handle htaccess-files.
+
+
 Device state backups will be uploaded every time you disconnect from a device. Downloaded log data will be uploaded as soon as they are downloaded successfully.
 * Every upload will only be triggered once. When uploading fails, MetaWear Admin will **not** try again at a later time, meaning that this file will just be skipped.
 * Also, syncing with the server is **one-way**. Data will automatically be uploaded but never be downloaded.
@@ -6,7 +9,7 @@ Device state backups will be uploaded every time you disconnect from a device. D
 
 
 > When providing the following URL: www.example.com/somefolder
-> MetaWear Admin will assume that the follwing URL exists: https://www.example.com/somefolder/wearable_sync.php
+> MetaWear Admin will assume that the following URL exists: https://www.example.com/somefolder/wearable_sync.php
 
 > When providing the following URL: www.example.com/somefolder/other_name.xyz
 > MetaWear Admin will assume that the following URL exists: https://www.example.com/somefolder/other_name.xyz
