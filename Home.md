@@ -1,4 +1,4 @@
-MetaWear Admin is a tool for using [mbientlab](https://mbientlab.com/) MetaWear boards in ESM research. It is mainly used and tested with the [MetaMotion R](https://mbientlab.com/metamotionr/).
+MetaWear Admin is a tool for using [mbientlab](https://mbientlab.com/) MetaWear boards in experience sampling (ESM) research. It is mainly tested and used with the [MetaMotion R](https://mbientlab.com/metamotionr/).
 The idea is, that researcher can use this tool to configure a device to their needs. The device can then be used independently and without having to be connected to a phone. All data will be stored on the device itself and can be downloaded by reconnecting it to the app at a later point in time.
 
 With MetaWear Admin you can:
