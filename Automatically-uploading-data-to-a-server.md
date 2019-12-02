@@ -11,7 +11,7 @@ Device state backups will be uploaded every time you disconnect from a device. D
 > When providing the following URL: www.example.com/somefolder/other_name.xyz
 > MetaWear Admin will assume that the following URL exists: https://www.example.com/somefolder/other_name.xyz
 
-The server must be able to accept all sent data. The easiest way to do that, is to copy both files in the backend-folder (XXX) to your server location.
+The server must be able to accept all sent data. The easiest way to do that, is to copy both files in the backend folder (XXX) to your server location.
 
 # The backend folder
 (XXX)
@@ -26,4 +26,4 @@ You will need to access the file structure of your server via FTP or other means
 
 # Server requirements
 Your server needs to support PHP, and PHP needs to have permission to create files and folders (on a Linux server, also make sure that the folder containing _wearable_sync.php_ has set the correct permissions).
-It also needs to support htaccess files. If not, you need to make sure that the automatically created _wearable_data_-folder is not accessible by third parties to protect your participants' data!
+It also needs to support htaccess files. If not, you need to make sure that the automatically created _wearable_data_ folder is not accessible by third parties to protect your participant's data!
