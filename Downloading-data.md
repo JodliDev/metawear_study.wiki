@@ -26,24 +26,29 @@ Depending on the data type, there will be different columns, but all files will 
 * **mac**: the MAC address of the device.
 * **date_formatted**: The formatted date string calculated from the time stamp (its formatting depends on the settings of your phone).
 * **time_formatted**: The formatted time string calculated from the time stamp (its formatting depends on the settings of your phone).
-* **timestamp**: The time stamp in miliseconds for the data entry (see <https://en.wikipedia.org/wiki/Unix_time>).
+* **timestamp**: The time stamp in miliseconds for the data entry (be aware that some software, for example most R packages, uses time stamps based on seconds; see <https://en.wikipedia.org/wiki/Unix_time>).
 
 ## Different output files
 
 Depending on the data route, different output files are created:
-* [acceleration](#acceleration): Contains data from the accelerometer (will be created when the option _Log acceleration_ in the button configuration is checked).
+* [bing_battery](#Columns-for-bing_battery): Contains logs of the battery charge (only created by timers).
+* [acceleration](#Columns-for-acceleration): Contains data from the accelerometer (will be created when the option _Log acceleration_ in the button configuration is checked).
 * [btn_count](#Columns-for-btn_count): Contains the number of button presses in succession (will be created when the option _Log number of button presses_ in the button configuration is checked).
 * [btn_length](#Columnsfor-btn_length): Contains the duration of each button press (will be created when the option _Log length of button presses_ in the button configuration is checked).
 * [btn_count_acceleration](#Columns-for-btn_count_acceleration): Contains the data from btn_count an acceleration combined with some additional computations.
 * [btn_length_acceleration](#Columns-for-btn_length_acceleration): Contains the data from btn_length and acceleration combined.
 
+### Columns for bing_battery
+
+* **battery_percent*: The remaining battery charge in percent.
+* **battery_voltage*: The remaining battery charge in Volt.
 
 ### Columns for acceleration
 
 * **x_axis**, **y_axis**, **z_axis**: The value that was logged from the device.
-* **x_angle**: The angle of the device calculated by the app, using the formular: _atan(x / &radic;(y&sup2; + z&sup2;) ) * 180 / PI_.
-* **y_angle**: The angle of the device calculated by the app, using the formular: _atan(y / &radic;(x&sup2; + z&sup2;) ) * 180 / PI_.
-* **z_angle**: The angle of the device calculated by the app, using the formular: _atan(z / &radic;(x&sup2; + y&sup2;) ) * 180 / PI_.
+* **x_angle**: The angle of the device calculated by the app, using the formula: _atan(x / &radic;(y&sup2; + z&sup2;) ) * 180 / PI_.
+* **y_angle**: The angle of the device calculated by the app, using the formula: _atan(y / &radic;(x&sup2; + z&sup2;) ) * 180 / PI_.
+* **z_angle**: The angle of the device calculated by the app, using the formula: _atan(z / &radic;(x&sup2; + y&sup2;) ) * 180 / PI_.
 
 ### Columns for btn_count
 
@@ -65,6 +70,6 @@ Depending on the data route, different output files are created:
 
 ### Columns for btn_length_acceleration
 
-* see [Columns for btn_count](#Columns-for-btn_count) and [Columns for acceleration](#Columns-for-acceleration).
+* see [Columns for btn_count](#Columns-for-btn_count) and [Columns for acceleration](#Columns-for-acceleration)/[Columns for btn_count_acceleration](#Colums-for-btn_count-acceleration).
 
 
